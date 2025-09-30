@@ -1,0 +1,368 @@
+{
+  "pm_kisan": {
+    "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "category": "income_support",
+    "description": "Direct income support scheme providing ₹6,000 per year to farmer families",
+    "benefits": [
+      "₹6,000 per year in three equal installments of ₹2,000 each",
+      "Direct benefit transfer to bank account",
+      "No need to visit government offices",
+      "Online application and status tracking",
+      "Covers all landholding farmer families"
+    ],
+    "eligibility": {
+      "land_ownership": "All landholding farmer families",
+      "farm_size": "No limit on farm size (updated in 2019)",
+      "exclusions": "Income tax payers, government employees, pensioners excluded"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Bank Account Details (IFSC Code)",
+      "Land Records (Khatauni/Khata Number/Land Passbook)",
+      "Mobile Number linked to Aadhaar"
+    ],
+    "how_to_apply": {
+      "online": "https://pmkisan.gov.in/",
+      "offline": "Visit nearest CSC, Agricultural Office, or Tehsil Office",
+      "helpline": "155261 or 1800-115-526",
+      "mobile_app": "PMKISAN Mobile App"
+    },
+    "status": "active",
+    "launched_year": 2019,
+    "coverage": "All India",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "states": ["All States and UTs"]
+  },
+  
+  "pmfby": {
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "category": "crop_insurance",
+    "description": "Comprehensive crop insurance scheme protecting farmers against crop losses due to natural calamities",
+    "benefits": [
+      "Maximum 2% premium for Kharif crops (farmer's share)",
+      "Maximum 1.5% premium for Rabi crops (farmer's share)",
+      "Maximum 5% premium for horticultural crops (farmer's share)",
+      "Coverage for all stages of crop cycle from pre-sowing to post-harvest",
+      "Quick settlement of claims within 60 days",
+      "Use of technology like satellites and drones for yield estimation"
+    ],
+    "eligibility": {
+      "farmers": "All farmers including sharecroppers and tenant farmers",
+      "crops": "All food grains, oilseeds, annual commercial/horticultural crops",
+      "area": "Notified areas for notified crops only"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Bank Account Details",
+      "Land Records (Khatauni/Revenue Records)",
+      "Sowing Certificate (for tenant farmers)",
+      "Previous year's insurance policy (if any)",
+      "Loan Sanction Letter (for loanee farmers)"
+    ],
+    "how_to_apply": {
+      "online": "https://pmfby.gov.in/ or Crop Insurance Mobile App",
+      "offline": "Nearest bank branch, CSC, insurance company office, or agriculture office",
+      "helpline": "1800-266-0004",
+      "deadline": "Before last date of sowing for each crop"
+    },
+    "status": "active",
+    "launched_year": 2016,
+    "coverage": "All India",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "states": ["All States participating in the scheme"]
+  },
+  
+  "kcc": {
+    "name": "Kisan Credit Card (KCC)",
+    "category": "credit_schemes",
+    "description": "Credit facility for farmers to meet agricultural and allied financing needs with flexible repayment",
+    "benefits": [
+      "Credit limit up to ₹3 lakh without collateral security",
+      "Interest rate as low as 7% per annum",
+      "Interest subvention of 3% for timely repayment (effective rate 4%)",
+      "Flexible repayment terms based on harvesting and income generation",
+      "Coverage for crop loans, post-harvest expenses, and allied activities",
+      "Personal accident insurance cover up to ₹50,000"
+    ],
+    "eligibility": {
+      "farmers": "All farmers - individual/joint cultivators, tenant farmers, oral lessees",
+      "land": "Owner cultivators and tenant farmers with valid documents",
+      "activities": "Agriculture and allied activities like animal husbandry, fisheries, beekeeping"
+    },
+    "documents_required": [
+      "Duly filled application form with photograph",
+      "Identity Proof (Aadhaar Card/Voter ID/Passport)",
+      "Address Proof (Aadhaar/Utility Bills)",
+      "Land documents (Revenue Records/Land Passbook)",
+      "Income Proof (for non-farmer activities)",
+      "Caste Certificate (if applicable)"
+    ],
+    "how_to_apply": {
+      "offline": "Visit nearest bank branch (Public/Private/Cooperative/RRBs)",
+      "banks": "All scheduled commercial banks, RRBs, and cooperative banks",
+      "helpline": "Contact respective bank's customer service",
+      "processing_time": "15-30 days after document verification"
+    },
+    "status": "active",
+    "launched_year": 1998,
+    "coverage": "All India",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "states": ["All States and UTs"]
+  },
+  
+  "soil_health_card": {
+    "name": "Soil Health Card Scheme",
+    "category": "technology",
+    "description": "Scheme to issue soil health cards to farmers for appropriate nutrient management and soil health improvement",
+    "benefits": [
+      "Free soil testing for 12 parameters",
+      "Nutrient status of soil and fertilizer recommendations",
+      "Soil health improvement measures and organic matter enhancement",
+      "Increased crop productivity through balanced fertilization",
+      "Reduced fertilizer costs by 15-20%",
+      "Digital soil health cards through mobile app"
+    ],
+    "eligibility": {
+      "farmers": "All farmers across India with agricultural land",
+      "coverage": "Every 2 years for irrigated areas, every 3 years for rainfed areas",
+      "land_type": "All types of agricultural land"
+    },
+    "documents_required": [
+      "Land ownership documents (Revenue Records)",
+      "Aadhaar Card",
+      "Mobile Number",
+      "Bank Account Details (for DBT schemes)"
+    ],
+    "how_to_apply": {
+      "offline": "Contact local Agriculture Extension Officer or Soil Testing Laboratory",
+      "online": "State agriculture department websites and Soil Health Card portal",
+      "mobile_app": "Soil Health Card Mobile App",
+      "process": "Soil sample collection → Testing → Card generation → Recommendations"
+    },
+    "status": "active",
+    "launched_year": 2015,
+    "coverage": "All India",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "states": ["All States and UTs"]
+  },
+  
+  "paramparagat_krishi": {
+    "name": "Paramparagat Krishi Vikas Yojana (PKVY)",
+    "category": "organic_farming",
+    "description": "Scheme to promote organic farming through cluster approach and provide end-to-end support",
+    "benefits": [
+      "₹50,000 per hectare over 3 years (₹31,000 for inputs + ₹8,800 for certification + ₹10,200 for value addition)",
+      "Cluster formation of 50 acres minimum",
+      "Organic inputs support (seeds, biofertilizers, biopesticides)",
+      "Third-party certification support",
+      "Market linkage assistance and value addition support",
+      "Training and capacity building"
+    ],
+    "eligibility": {
+      "farmers": "Farmers willing to adopt organic farming practices",
+      "cluster": "Minimum 20 farmers with 50 acres (can be relaxed in hilly/tribal areas)",
+      "crops": "All crops suitable for organic farming",
+      "commitment": "3-year commitment to organic farming"
+    },
+    "documents_required": [
+      "Application form with farmer details",
+      "Land documents (Revenue Records)",
+      "Aadhaar Card of all participating farmers",
+      "Bank Account Details",
+      "Group formation documents and resolution",
+      "Consent letter for organic farming"
+    ],
+    "how_to_apply": {
+      "offline": "Through State Agriculture Department and District Collector Office",
+      "process": "Form farmer groups → Submit proposal → Verification → Approval → Implementation",
+      "contact": "District Agriculture Officer or Project Director ATMA"
+    },
+    "status": "active",
+    "launched_year": 2015,
+    "coverage": "All India",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "states": ["All States implementing organic farming programs"]
+  },
+  
+  "mahila_kisan": {
+    "name": "Mahila Kisan Sashaktikaran Pariyojana (MKSP)",
+    "category": "women_farmers",
+    "description": "Scheme to enhance opportunities for women in agriculture and make farming more remunerative",
+    "benefits": [
+      "Capacity building of women farmers through training programs",
+      "Skill development in modern agricultural practices",
+      "Technology demonstration and exposure visits",
+      "Market linkage support and value chain development",
+      "Formation and strengthening of women self-help groups",
+      "Support for women-friendly tools and equipment"
+    ],
+    "eligibility": {
+      "target": "Women farmers and rural women engaged in agriculture",
+      "focus": "Women involved in agriculture and allied activities",
+      "groups": "Women Self-Help Groups and Farmer Producer Organizations"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Bank Account Details",
+      "Self-Help Group membership certificate (if applicable)",
+      "Land documents (if land owner)",
+      "Income certificate"
+    ],
+    "how_to_apply": {
+      "offline": "Contact local Agriculture Extension Officer, Women Development Officer, or ATMA",
+      "process": "Through existing schemes like NRLM, NFSM, and state-specific programs",
+      "contact": "District Rural Development Agency or Agriculture Department"
+    },
+    "status": "active",
+    "launched_year": 2010,
+    "coverage": "All India",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "states": ["All States with focus on women empowerment"]
+  },
+  
+  "pradhan_mantri_krishi_sinchai": {
+    "name": "Pradhan Mantri Krishi Sinchai Yojana (PMKSY)",
+    "category": "subsidies",
+    "description": "Scheme to expand cultivated area with assured irrigation and improve water use efficiency",
+    "benefits": [
+      "Per Drop More Crop - Micro irrigation subsidy up to 55% for small farmers",
+      "Drip and sprinkler irrigation system support",
+      "Water harvesting and conservation structures",
+      "Renovation of traditional water bodies",
+      "Command area development and management",
+      "Groundwater development in water-stressed areas"
+    ],
+    "eligibility": {
+      "farmers": "All categories of farmers",
+      "land": "Agricultural land with water source availability",
+      "subsidy_rates": "Small/Marginal: 55%, Other farmers: 45%, Women/SC/ST: Additional 5%"
+    },
+    "documents_required": [
+      "Application form with technical specifications",
+      "Land ownership documents",
+      "Aadhaar Card and PAN Card",
+      "Bank Account Details",
+      "Water source availability certificate",
+      "Quotation from approved vendors"
+    ],
+    "how_to_apply": {
+      "online": "State agriculture department portals and PMKSY website",
+      "offline": "District Agriculture Office or Horticulture Department",
+      "process": "Application → Technical approval → Installation → Verification → Subsidy release"
+    },
+    "status": "active",
+    "launched_year": 2015,
+    "coverage": "All India",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "states": ["All States with water scarcity and irrigation needs"]
+  },
+  
+  "national_agriculture_market": {
+    "name": "National Agriculture Market (e-NAM)",
+    "category": "technology",
+    "description": "Online trading platform for agricultural commodities to provide better price discovery",
+    "benefits": [
+      "Online trading platform for better price discovery",
+      "Transparent auction process",
+      "Direct payment to farmers' bank accounts",
+      "Quality assaying facilities",
+      "Reduced transaction costs",
+      "Access to nationwide market"
+    ],
+    "eligibility": {
+      "farmers": "All farmers selling agricultural produce",
+      "traders": "Licensed traders and commission agents",
+      "markets": "APMC markets integrated with e-NAM platform"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Bank Account Details",
+      "Mobile Number",
+      "Land documents (for farmers)",
+      "Trade License (for traders)"
+    ],
+    "how_to_apply": {
+      "online": "https://enam.gov.in/web/",
+      "mobile_app": "e-NAM Mobile App",
+      "offline": "Visit integrated APMC markets",
+      "helpline": "1800-270-0224"
+    },
+    "status": "active",
+    "launched_year": 2016,
+    "coverage": "1000+ markets across India",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "states": ["22 States and 3 UTs with integrated markets"]
+  },
+  
+  "kisan_rail": {
+    "name": "Kisan Rail Scheme",
+    "category": "technology",
+    "description": "Dedicated rail service for transportation of perishable agricultural products",
+    "benefits": [
+      "50% subsidy on transportation of fruits and vegetables",
+      "Faster transportation with minimal handling",
+      "Reduced post-harvest losses",
+      "Better market access for farmers",
+      "Cold storage facilities in trains",
+      "Direct connectivity between production and consumption centers"
+    ],
+    "eligibility": {
+      "farmers": "Individual farmers, FPOs, and agricultural cooperatives",
+      "products": "Fruits, vegetables, dairy products, meat, fish, and other perishables",
+      "quantity": "Minimum consignment as per railway guidelines"
+    },
+    "documents_required": [
+      "Consignment booking form",
+      "Invoice and packing list",
+      "Quality certificate (if required)",
+      "Aadhaar Card of consigner",
+      "GSTIN (if applicable)"
+    ],
+    "how_to_apply": {
+      "online": "Indian Railways freight booking portal",
+      "offline": "Nearest railway freight booking office",
+      "contact": "Railway freight customer care"
+    },
+    "status": "active",
+    "launched_year": 2020,
+    "coverage": "100+ routes across India",
+    "ministry": "Ministry of Railways (in coordination with Agriculture Ministry)",
+    "states": ["All States with railway connectivity"]
+  },
+  
+  "formation_promotion_fpo": {
+    "name": "Formation and Promotion of Farmer Producer Organizations (FPOs)",
+    "category": "young_farmers",
+    "description": "Scheme to form and promote 10,000 new FPOs to provide end-to-end support to farmers",
+    "benefits": [
+      "Financial support of ₹18.00 lakh per FPO over 5 years",
+      "Business development support and training",
+      "Market linkage and value chain development",
+      "Access to credit and financial services",
+      "Technology and equipment support",
+      "Professional management support"
+    ],
+    "eligibility": {
+      "farmers": "Minimum 300 farmers in plains, 100 in hilly areas",
+      "crops": "All agricultural and horticultural crops",
+      "registration": "Must be registered under Companies Act or Cooperative Act"
+    },
+    "documents_required": [
+      "FPO registration certificate",
+      "Member farmers' list with Aadhaar",
+      "Business plan and project report",
+      "Bank Account Details of FPO",
+      "Board resolution for scheme participation"
+    ],
+    "how_to_apply": {
+      "offline": "Through NABARD, SFAC, or implementing agencies",
+      "process": "FPO formation → Registration → Business plan → Funding approval",
+      "contact": "District Collector or NABARD regional office"
+    },
+    "status": "active",
+    "launched_year": 2020,
+    "coverage": "All India",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "states": ["All States and UTs"]
+  }
+}

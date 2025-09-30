@@ -1,0 +1,106 @@
+{
+  "healthy": {
+    "description": "Plant appears healthy with no signs of disease",
+    "severity": "none",
+    "treatment": [],
+    "prevention": [
+      "Maintain proper spacing between plants",
+      "Ensure adequate drainage",
+      "Regular monitoring for early detection",
+      "Use disease-resistant varieties when available"
+    ],
+    "organic_solutions": [
+      "Continue good agricultural practices",
+      "Regular application of compost",
+      "Crop rotation to maintain soil health"
+    ]
+  },
+  "bacterial_blight": {
+    "description": "Bacterial infection causing leaf spots and blight",
+    "severity": "high",
+    "treatment": [
+      "Remove and destroy infected plant parts",
+      "Apply copper-based fungicides",
+      "Improve air circulation around plants",
+      "Avoid overhead watering"
+    ],
+    "prevention": [
+      "Use disease-free seeds",
+      "Maintain proper plant spacing",
+      "Avoid working in wet fields",
+      "Crop rotation with non-host crops"
+    ],
+    "organic_solutions": [
+      "Neem oil spray (10ml per liter)",
+      "Copper sulfate solution",
+      "Baking soda spray (1 tsp per liter)",
+      "Garlic and chili pepper extract"
+    ]
+  },
+  "leaf_spot": {
+    "description": "Fungal disease causing circular spots on leaves",
+    "severity": "medium",
+    "treatment": [
+      "Apply fungicide spray",
+      "Remove infected leaves",
+      "Improve air circulation",
+      "Reduce humidity around plants"
+    ],
+    "prevention": [
+      "Avoid overhead irrigation",
+      "Plant in well-ventilated areas",
+      "Regular inspection of plants",
+      "Maintain proper plant nutrition"
+    ],
+    "organic_solutions": [
+      "Turmeric powder paste application",
+      "Baking soda and soap solution",
+      "Neem leaf extract spray",
+      "Cow urine diluted spray"
+    ]
+  },
+  "powdery_mildew": {
+    "description": "White powdery growth on leaf surfaces",
+    "severity": "medium",
+    "treatment": [
+      "Apply sulfur-based fungicides",
+      "Increase air circulation",
+      "Remove severely infected parts",
+      "Avoid high humidity conditions"
+    ],
+    "prevention": [
+      "Plant resistant varieties",
+      "Proper spacing for air circulation",
+      "Avoid excessive nitrogen fertilization",
+      "Water at soil level, not leaves"
+    ],
+    "organic_solutions": [
+      "Milk spray (1:10 ratio with water)",
+      "Baking soda solution spray",
+      "Neem oil application",
+      "Garlic extract spray"
+    ]
+  },
+  "rust": {
+    "description": "Orange or reddish pustules on leaf undersides",
+    "severity": "medium",
+    "treatment": [
+      "Apply appropriate fungicides",
+      "Remove infected plant debris",
+      "Improve air circulation",
+      "Avoid overhead watering"
+    ],
+    "prevention": [
+      "Plant resistant varieties",
+      "Ensure proper drainage",
+      "Avoid dense planting",
+      "Regular field sanitation"
+    ],
+    "organic_solutions": [
+      "Bordeaux mixture spray",
+      "Copper sulfate solution",
+      "Turmeric and neem oil mixture",
+      "Wood ash dusting"
+    ]
+  }
+}

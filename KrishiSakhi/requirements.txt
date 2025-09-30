@@ -1,0 +1,25 @@
+streamlit>=1.31
+openai>=1.0.0
+groq>=0.9.0
+python-dotenv>=1.0.0
+
+# Voice I/O
+SpeechRecognition>=3.10.0
+pyaudio>=0.2.11
+gTTS>=2.3.0
+pygame>=2.5.0
+
+# Web/HTTP
+requests>=2.31.0
+
+# Data & charts
+pandas>=2.0.0
+plotly>=5.18.0
+
+# Images & ML
+numpy>=1.21.0
+pillow>=9.0.0
+opencv-python>=4.7.0
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
